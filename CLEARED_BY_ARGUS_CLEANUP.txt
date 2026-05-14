@@ -1,0 +1,3 @@
+repo=OrMizrahi12/argus-wgs-shira-studio-kfar-saba-concept
+cleared_at_utc=2026-05-14T13:18:11.764705+00:00
+action=disable_pages_and_force_push_minimal_main
